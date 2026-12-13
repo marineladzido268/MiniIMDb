@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#101010"
+    android:padding="20dp">
+
+    <!--Naziv aplikacije-->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MINI IMDb"
+        android:textColor="#d8b56a"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <!--Podnaslov -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="YOUR MOVIE COLLECTION"
+        android:textColor="#999999"
+        android:textSize="11sp"
+        android:letterSpacing="0.15"
+        android:layout_marginTop="4dp" />
+
+    <!--Polje za pretragu-->
+    <EditText
+        android:id="@+id/searchInput"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="28dp"
+        android:hint="Search movies..."
+        android:textColor="#FFFFFF"
+        android:textColorHint="#999999"
+        android:backgroundTint="#D8B56A"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:inputType="text" />
+
+    <!--naslov sekcije-->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Popular Movies"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="28dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/movieRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp" />
+</LinearLayout>
